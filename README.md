@@ -1,5 +1,5 @@
-<h1 align="center">Hey, soy Sergio González 👋</h1>
-<h3 align="center">Desarrollador Web</h3>
+<h1>Desarrollador Web</h1>
+<h2>Hey, soy Sergio González 👋</h2>
 
 - 🌱 Stack Favorito: **PHP, Wordpress, Laravel, Astro, TailwindCSS y MySQL**.
   
