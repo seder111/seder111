@@ -1,7 +1,7 @@
 <h1 align="center">Hey, soy Sergio González 👋</h1>
-<h3 align="center">FullStack Web Developer Junior, especializado en Aplicaciones Web.</h3>
+<h3 align="center">Desarrollador Web</h3>
 
-- 🌱 Stack Favorito: **PHP, Laravel, TailwindCSS y MySQL**.
+- 🌱 Stack Favorito: **PHP, Wordpress, Laravel, Astro, TailwindCSS y MySQL**.
   
 - 🇬🇧 English level: B1.
   
